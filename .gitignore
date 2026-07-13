@@ -1,0 +1,6 @@
+.next
+node_modules
+work/.npm-cache
+work/next-swc-cache
+*.log
+.DS_Store
